@@ -1,5 +1,5 @@
 const User = require("../models/User");
-const { cloudinary, upload } = require("../utils/cloudinary");
+const { upload, uploadToCloudinary } = require("../utils/cloudinary");
 
 // GET /api/users — all users except self
 const getAllUsers = async (req, res) => {
